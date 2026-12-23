@@ -1,0 +1,6 @@
+A,B,mean_A,mean_B,p_value
+Prior only,Q-learning,55.0,47.3333,0.0002
+Feedback only,Q-learning,47.5,47.3333,0.7095
+Full hybrid,Q-learning,55.6667,47.3333,0.0001
+Full hybrid,Prior only,55.6667,55.0,0.6419
+Full hybrid,Feedback only,55.6667,47.5,0.0004
