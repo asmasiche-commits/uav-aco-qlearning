@@ -19,12 +19,15 @@ Install with: `pip install -r requirements.txt`
 - `aco_rl_uav_kappa_newmaps.py`: sweep of the prior weight kappa on 30 new maps.
 - `aco_rl_uav_dstar.py`: D* Lite baseline.
 - `aco_rl_uav_trajectories.py`: example trajectories.
+
 Run any script with `python3 <script>.py --help` to list its options.
 
 ## Commands used for the newer analyses
+```
 python3 aco_rl_uav_dstar.py --runs 30 --out results_dstar
 python3 aco_rl_uav_trajectories.py --scenario 2 --seed 0 --out results_traj
 python3 aco_rl_uav_kappa_newmaps.py --runs 30 --workers 2 --out results_kappa_new
+```
 
 ## Results
 Raw results (one line per scenario, seed and method) and Wilcoxon tests are the
